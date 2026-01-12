@@ -1,0 +1,1 @@
+INSERT INTO [user_tb] ([user_id], [password], [name], [tel], [created_at], [created_by], [updated_at], [updated_by]) VALUES ('user', '1234', '송지우', '01058288562', GETDATE(), GETDATE(), GETDATE(), GETDATE());
